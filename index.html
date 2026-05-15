@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport"
+  content="width=device-width, initial-scale=1.0">
+
+  <title>TravelEase</title>
+
+  <link rel="stylesheet"
+  href="css/style.css">
+
+</head>
+
+<body>
+
+  <!-- Navbar -->
+
+  <nav class="navbar">
+
+    <h1 class="logo">TravelEase</h1>
+
+    <ul class="nav-links">
+
+      <li><a href="#">Home</a></li>
+
+      <li><a href="#destinations">Destinations</a></li>
+
+      <li><a href="#packages">Packages</a></li>
+
+      <li><a href="#contact">Contact</a></li>
+
+    </ul>
+
+  </nav>
+
+  <!-- Hero Section -->
+
+  <section class="hero">
+
+    <div class="hero-content">
+
+      <h2>Explore The World</h2>
+
+      <p>
+        Book your dream destination with ease.
+      </p>
+
+      <button id="exploreBtn">
+        Explore Now
+      </button>
+
+    </div>
+
+  </section>
+
+  <!-- Search Section -->
+
+  <section class="search-section">
+
+    <h2>Find Your Destination</h2>
+
+    <input type="text"
+    id="searchInput"
+    placeholder="Search destinations...">
+
+  </section>
+
+  <!-- Destination Cards -->
+
+  <section id="destinations"
+  class="destinations">
+
+    <h2 class="section-title">
+      Popular Destinations
+    </h2>
+
+    <div id="destinationContainer"
+    class="destination-container">
+
+      <!-- Cards will come from JS -->
+
+    </div>
+
+  </section>
+
+  <!-- Booking Modal -->
+
+  <div id="bookingModal"
+  class="modal">
+
+    <div class="modal-content">
+
+      <span id="closeModal"
+      class="close-btn">
+      &times;
+      </span>
+
+      <h2>Book Your Trip</h2>
+
+      <form id="bookingForm">
+
+        <input type="text"
+        placeholder="Full Name"
+        required>
+
+        <input type="email"
+        placeholder="Email"
+        required>
+
+        <input type="date"
+        required>
+
+        <input type="number"
+        placeholder="Number of Travelers"
+        required>
+
+        <button type="submit">
+          Confirm Booking
+        </button>
+
+      </form>
+
+    </div>
+
+  </div>
+
+  <!-- Booking History -->
+
+  <section class="history-section">
+
+    <h2 class="section-title">
+      Booking History
+    </h2>
+
+    <div id="historyContainer"
+    class="destination-container">
+
+    </div>
+
+  </section>
+
+  <!-- Footer -->
+
+  <footer id="contact">
+
+    <p>
+      © 2026 TravelEase. All Rights Reserved.
+    </p>
+
+  </footer>
+
+  <script src="js/app.js"></script>
+
+</body>
+
+</html>
